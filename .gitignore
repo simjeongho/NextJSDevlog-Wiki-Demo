@@ -5,6 +5,9 @@ Next.js 토이 프로젝트 교육 자료 기획 - Claude
 # 데모 핸드오프 plan — 커밋하지 않는다(plan 머리말).
 2026-06-29-nextjsdevlog-wiki-demo.md
 
+# 빌드 컨텍스트 채팅 export(txt) — 대용량·비공개 원본. 발췌만 raw로 분절.
+NextJSDevlogContext_*.txt
+
 # OS / 에디터
 .DS_Store
 Thumbs.db
