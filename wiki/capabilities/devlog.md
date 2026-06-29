@@ -8,6 +8,8 @@ layer: application
 sources:
   - path: raw/requirements/devlog-product-requirements.md
     ref: "§2 R1~R5, §3"
+  - path: raw/screen-definitions/devlog-post-screens.md
+    ref: "SCR-POST-LIST, SCR-POST-WRITE, SCR-POST-DETAIL"
 traces: []
 tags: [devlog, post]
 last_verified: 2026-06-29
@@ -30,12 +32,12 @@ DevLog(개발자 학습기록+블로그)의 **글(post) 작성·조회** 업무 
 
 ## 구성요소
 
-후속 화면정의서 ingest(`raw/screen-definitions/devlog-post-screens.md`)에서 아래가 증류되어 이 허브에 연결될 예정이다. (아직 생성 전이라 링크는 텍스트로만 표기)
-
-- **엔티티**: post (글 1건의 데이터 모양) — 화면정의서 ingest 예정.
-- **쿼리**: 목록 조회(최신순) · slug 단건 조회 · 태그 목록 · 글 생성 — 화면정의서 ingest 예정.
-- **인터페이스**: 글 작성 Server Action — 화면정의서 ingest 예정.
-- **정책/결정**: slug 파생·읽기시간·요약 자동생성·익명 author 등 — 회의 결정 ingest 예정.
+- 엔티티: [[entities/post]]
+- 쿼리(목록): [[queries/post-list]]
+- 쿼리(단건): [[queries/post-get-by-slug]]
+- 쿼리(태그): [[queries/post-tags]]
+- 쿼리(생성): [[queries/post-create]]
+- 인터페이스: [[interfaces/post-create-action]]
 
 ## 비기능 제약
 
