@@ -35,3 +35,11 @@ tags: [adr, auth, author, session]
 
 - 긍정: 실제 작성자 귀속으로 다중 사용자·본인 데이터 관리 요구(R2)가 충족된다.
 - 부정: 비로그인 상태에서는 글 작성·학습 기록이 불가하다(보호 라우트 정책([[policies/protected-routes]])으로 사전 차단).
+
+<!-- raw-backlinks -->
+
+## 출처 (raw 백링크)
+
+> Obsidian 그래프용 raw→wiki 연결. 정식 출처는 frontmatter `sources`.
+
+- [auth-decisions](../../raw/meetings-contracts/auth-decisions.md)

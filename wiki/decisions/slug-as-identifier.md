@@ -29,3 +29,11 @@ URL 식별자로 `slug`를 사용한다. slug는 제목에서 파생한다(파�
 
 - 긍정: 읽기 좋은 URL, 동적 라우팅 패턴 학습 효과.
 - 부정: 동명 제목 충돌 회피 로직(번호 suffix 등)이 없어 같은 제목의 글은 저장 실패할 수 있다(미해결 — 토이 범위에서 허용).
+
+<!-- raw-backlinks -->
+
+## 출처 (raw 백링크)
+
+> Obsidian 그래프용 raw→wiki 연결. 정식 출처는 frontmatter `sources`.
+
+- [devlog-post-decisions](../../raw/meetings-contracts/devlog-post-decisions.md)

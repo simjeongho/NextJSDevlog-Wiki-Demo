@@ -37,3 +37,11 @@ last_verified: 2026-06-29
 ## 코드 위치
 
 - `NextJSDevlog:lib/posts.ts` (getPostBySlug)
+
+<!-- raw-backlinks -->
+
+## 출처 (raw 백링크)
+
+> Obsidian 그래프용 raw→wiki 연결. 정식 출처는 frontmatter `sources`.
+
+- [devlog-post-screens](../../raw/screen-definitions/devlog-post-screens.md)

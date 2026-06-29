@@ -33,3 +33,11 @@ tags: [adr, devlog, auth, author]
 - **인증 도입 시 이 결정은 후속 ADR로 대체(supersede) 예정이다.**
 
 → [[decisions/author-from-session]]로 대체됨(인증 도입)
+
+<!-- raw-backlinks -->
+
+## 출처 (raw 백링크)
+
+> Obsidian 그래프용 raw→wiki 연결. 정식 출처는 frontmatter `sources`.
+
+- [devlog-post-decisions](../../raw/meetings-contracts/devlog-post-decisions.md)

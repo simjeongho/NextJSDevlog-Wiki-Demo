@@ -31,3 +31,11 @@ tags: [adr, devlog, server-component, server-action, app-router]
 
 - 긍정: 사내 표준 패턴 학습·체득, 불필요한 API 레이어 제거로 코드 단순화.
 - 부정: 서버 컴포넌트/서버 액션 개념에 익숙하지 않은 경우 학습 곡선 존재.
+
+<!-- raw-backlinks -->
+
+## 출처 (raw 백링크)
+
+> Obsidian 그래프용 raw→wiki 연결. 정식 출처는 frontmatter `sources`.
+
+- [devlog-post-decisions](../../raw/meetings-contracts/devlog-post-decisions.md)

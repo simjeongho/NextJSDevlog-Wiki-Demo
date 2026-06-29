@@ -46,3 +46,12 @@ Next.js Server Action (POST). 타이머(클라이언트 컴포넌트)가 정지 
 ## 외부 시스템 / 소유자
 
 - 시스템: NextJSDevlog App Router / 소유자: 미정
+
+<!-- raw-backlinks -->
+
+## 출처 (raw 백링크)
+
+> Obsidian 그래프용 raw→wiki 연결. 정식 출처는 frontmatter `sources`.
+
+- [study-tracking-screens](../../raw/screen-definitions/study-tracking-screens.md)
+- [study-tracking-decisions](../../raw/meetings-contracts/study-tracking-decisions.md)

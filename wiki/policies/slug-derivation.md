@@ -37,3 +37,11 @@ tags: [devlog, slug, policy]
 ## 예외
 
 - 동명 제목 충돌 회피 로직(번호 suffix 등)은 현재 미구현. 동일 제목 글 저장 시 실패할 수 있다(토이 범위에서 허용된 미해결 이슈).
+
+<!-- raw-backlinks -->
+
+## 출처 (raw 백링크)
+
+> Obsidian 그래프용 raw→wiki 연결. 정식 출처는 frontmatter `sources`.
+
+- [devlog-post-decisions](../../raw/meetings-contracts/devlog-post-decisions.md)

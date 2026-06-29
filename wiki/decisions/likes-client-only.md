@@ -31,3 +31,11 @@ tags: [adr, devlog, post, client-state]
 - 긍정: useState/불변성 학습에 집중, 스키마 단순.
 - 부정: 새로고침 시 좋아요 수 초기화(영속 안 됨) — 데모 한계로 의도된 동작.
 - **이 결정 때문에 [[entities/post]]에는 likes 필드가 없다** (기획↔구현 차이를 wiki가 코드 기준으로 반영한 사례).
+
+<!-- raw-backlinks -->
+
+## 출처 (raw 백링크)
+
+> Obsidian 그래프용 raw→wiki 연결. 정식 출처는 frontmatter `sources`.
+
+- [post-likes-decision](../../raw/meetings-contracts/post-likes-decision.md)

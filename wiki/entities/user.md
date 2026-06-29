@@ -44,3 +44,11 @@ last_verified: 2026-06-30
 
 - [[capabilities/auth]]
 - [[interfaces/auth-nextauth]]
+
+<!-- raw-backlinks -->
+
+## 출처 (raw 백링크)
+
+> Obsidian 그래프용 raw→wiki 연결. 정식 출처는 frontmatter `sources`.
+
+- [auth-screens](../../raw/screen-definitions/auth-screens.md)

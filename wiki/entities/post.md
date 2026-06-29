@@ -72,3 +72,13 @@ DevLog에서 학습자가 작성·발행하는 글 1건. 목록·상세·작성 
 ## 사용처
 
 - [[capabilities/devlog]]
+
+<!-- raw-backlinks -->
+
+## 출처 (raw 백링크)
+
+> Obsidian 그래프용 raw→wiki 연결. 정식 출처는 frontmatter `sources`.
+
+- [devlog-post-screens](../../raw/screen-definitions/devlog-post-screens.md)
+- [devlog-post-decisions](../../raw/meetings-contracts/devlog-post-decisions.md)
+- [auth-decisions](../../raw/meetings-contracts/auth-decisions.md)

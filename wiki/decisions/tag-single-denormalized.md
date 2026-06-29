@@ -29,3 +29,11 @@ tags: [adr, devlog, tag, schema]
 
 - 긍정: 스키마·쿼리 단순, 토이 범위에서 충분.
 - 부정: 글 1건에 여러 태그 부여 불가, 태그 이름 변경 시 전체 rows 갱신 필요.
+
+<!-- raw-backlinks -->
+
+## 출처 (raw 백링크)
+
+> Obsidian 그래프용 raw→wiki 연결. 정식 출처는 frontmatter `sources`.
+
+- [devlog-post-decisions](../../raw/meetings-contracts/devlog-post-decisions.md)

@@ -58,3 +58,13 @@ DevLog의 **학습 시간 측정 → 저장 → 시각화** 업무 능력을 묶
 - [ ] 대시보드에 누적·이번 주·연속일수 통계 카드가 표시된다.
 - [ ] 26주 잔디밭과 최근 7일 주간 차트가 표시된다.
 - [ ] 비로그인 사용자는 대시보드에 접근할 수 없다.
+
+<!-- raw-backlinks -->
+
+## 출처 (raw 백링크)
+
+> Obsidian 그래프용 raw→wiki 연결. 정식 출처는 frontmatter `sources`.
+
+- [study-tracking-requirements](../../raw/requirements/study-tracking-requirements.md)
+- [study-tracking-screens](../../raw/screen-definitions/study-tracking-screens.md)
+- [study-tracking-decisions](../../raw/meetings-contracts/study-tracking-decisions.md)

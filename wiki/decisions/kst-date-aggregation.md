@@ -32,3 +32,11 @@ tags: [devlog, study-log, adr, timezone]
 
 - 긍정: 사용자가 체감하는 날짜와 시각화가 정확히 일치.
 - 부정: 서버 배포 환경의 로컬 타임존이 KST가 아니면 집계 오류 위험 → 서버 환경을 KST로 설정하거나 명시적 오프셋 변환 코드가 필요.
+
+<!-- raw-backlinks -->
+
+## 출처 (raw 백링크)
+
+> Obsidian 그래프용 raw→wiki 연결. 정식 출처는 frontmatter `sources`.
+
+- [study-tracking-decisions](../../raw/meetings-contracts/study-tracking-decisions.md)

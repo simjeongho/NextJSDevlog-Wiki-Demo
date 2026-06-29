@@ -43,3 +43,12 @@ last_verified: 2026-06-30
 ## 코드 위치
 
 - `NextJSDevlog:lib/study-logs.ts`
+
+<!-- raw-backlinks -->
+
+## 출처 (raw 백링크)
+
+> Obsidian 그래프용 raw→wiki 연결. 정식 출처는 frontmatter `sources`.
+
+- [study-tracking-screens](../../raw/screen-definitions/study-tracking-screens.md)
+- [study-tracking-decisions](../../raw/meetings-contracts/study-tracking-decisions.md)

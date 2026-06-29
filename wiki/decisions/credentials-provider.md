@@ -31,3 +31,11 @@ tags: [adr, auth, nextauth]
 
 - 긍정: 교육 시간·폐쇄망 제약 내에서 인증의 핵심 흐름(세션·보호 라우트)을 충분히 학습할 수 있다.
 - 부정: 실운영 전환 시 provider 교체(Credentials → SAML) 필요. 단, 세션·보호 라우트 구조는 그대로 재사용 가능.
+
+<!-- raw-backlinks -->
+
+## 출처 (raw 백링크)
+
+> Obsidian 그래프용 raw→wiki 연결. 정식 출처는 frontmatter `sources`.
+
+- [auth-decisions](../../raw/meetings-contracts/auth-decisions.md)

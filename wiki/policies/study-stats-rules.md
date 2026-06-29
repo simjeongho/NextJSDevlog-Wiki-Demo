@@ -39,3 +39,11 @@ last_verified: 2026-06-30
 ## 예외
 
 - 없음
+
+<!-- raw-backlinks -->
+
+## 출처 (raw 백링크)
+
+> Obsidian 그래프용 raw→wiki 연결. 정식 출처는 frontmatter `sources`.
+
+- [study-tracking-decisions](../../raw/meetings-contracts/study-tracking-decisions.md)

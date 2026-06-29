@@ -49,3 +49,13 @@ DevLog에서 학습자가 타이머로 측정한 학습 세션 1건. 로그인�
 ## 사용처
 
 - [[capabilities/study-tracking]]
+
+<!-- raw-backlinks -->
+
+## 출처 (raw 백링크)
+
+> Obsidian 그래프용 raw→wiki 연결. 정식 출처는 frontmatter `sources`.
+
+- [study-tracking-screens](../../raw/screen-definitions/study-tracking-screens.md)
+- [study-tracking-decisions](../../raw/meetings-contracts/study-tracking-decisions.md)
+- [auth-decisions](../../raw/meetings-contracts/auth-decisions.md)

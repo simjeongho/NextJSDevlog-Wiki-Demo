@@ -51,3 +51,13 @@ Next.js Server Action (폼 제출 경계). 클라이언트 폼에서 직접 호�
 ## 코드 위치
 
 - `NextJSDevlog:lib/actions.ts` (createPost)
+
+<!-- raw-backlinks -->
+
+## 출처 (raw 백링크)
+
+> Obsidian 그래프용 raw→wiki 연결. 정식 출처는 frontmatter `sources`.
+
+- [devlog-post-screens](../../raw/screen-definitions/devlog-post-screens.md)
+- [devlog-post-decisions](../../raw/meetings-contracts/devlog-post-decisions.md)
+- [auth-decisions](../../raw/meetings-contracts/auth-decisions.md)

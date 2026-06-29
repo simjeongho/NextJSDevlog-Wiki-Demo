@@ -42,3 +42,11 @@ NextAuth v4 — Next.js App Router 위에서 동작하는 서버사이드 세션
 ## 외부 시스템 / 소유자
 
 - 시스템: NextAuth (오픈소스 라이브러리, v4) / 소유자: 프로젝트 내부 설정
+
+<!-- raw-backlinks -->
+
+## 출처 (raw 백링크)
+
+> Obsidian 그래프용 raw→wiki 연결. 정식 출처는 frontmatter `sources`.
+
+- [auth-screens](../../raw/screen-definitions/auth-screens.md)

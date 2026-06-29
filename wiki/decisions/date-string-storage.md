@@ -28,3 +28,11 @@ tags: [adr, devlog, date, schema]
 
 - 긍정: 스키마·쿼리 단순화, 포맷 일관성 보장.
 - 부정: 날짜 연산(범위 검색, 시간대 변환)이 필요해지면 마이그레이션 필요.
+
+<!-- raw-backlinks -->
+
+## 출처 (raw 백링크)
+
+> Obsidian 그래프용 raw→wiki 연결. 정식 출처는 frontmatter `sources`.
+
+- [devlog-post-decisions](../../raw/meetings-contracts/devlog-post-decisions.md)

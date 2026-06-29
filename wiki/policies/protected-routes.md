@@ -40,3 +40,11 @@ tags: [auth, security, middleware, protected-routes]
 ## 예외
 
 - 없음 (공개 접근 허용 라우트는 미들웨어 matcher에서 제외)
+
+<!-- raw-backlinks -->
+
+## 출처 (raw 백링크)
+
+> Obsidian 그래프용 raw→wiki 연결. 정식 출처는 frontmatter `sources`.
+
+- [auth-decisions](../../raw/meetings-contracts/auth-decisions.md)

@@ -50,3 +50,13 @@ DevLog의 **인증·세션·보호 라우트** 업무 능력을 묶는 SPINE 허
 - [ ] 로그인/로그아웃이 동작하고 세션에 사용자 id·표시명이 담긴다.
 - [ ] 비로그인 사용자는 /write·/dashboard 접근 시 로그인으로 리다이렉트된다.
 - [ ] 로그인 후 글 작성자·학습기록 소유자가 세션 사용자로 귀속된다.
+
+<!-- raw-backlinks -->
+
+## 출처 (raw 백링크)
+
+> Obsidian 그래프용 raw→wiki 연결. 정식 출처는 frontmatter `sources`.
+
+- [auth-requirements](../../raw/requirements/auth-requirements.md)
+- [auth-screens](../../raw/screen-definitions/auth-screens.md)
+- [auth-decisions](../../raw/meetings-contracts/auth-decisions.md)

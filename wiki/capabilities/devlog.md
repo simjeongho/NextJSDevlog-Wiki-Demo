@@ -62,3 +62,13 @@ DevLog(개발자 학습기록+블로그)의 **글(post) 작성·조회** 업무 
 - [ ] 발행된 글이 최신순 카드 목록에 표시된다(title·author·date·tag·excerpt).
 - [ ] `/posts/[slug]`에서 글 상세(본문·읽기시간 포함)가 표시된다.
 - [ ] 검색·태그 필터로 목록을 좁힐 수 있다.
+
+<!-- raw-backlinks -->
+
+## 출처 (raw 백링크)
+
+> Obsidian 그래프용 raw→wiki 연결. 정식 출처는 frontmatter `sources`.
+
+- [devlog-product-requirements](../../raw/requirements/devlog-product-requirements.md)
+- [devlog-post-screens](../../raw/screen-definitions/devlog-post-screens.md)
+- [devlog-post-decisions](../../raw/meetings-contracts/devlog-post-decisions.md)
