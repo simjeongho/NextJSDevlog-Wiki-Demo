@@ -15,6 +15,7 @@
 | 2026-06-30 | raw/meetings-contracts/study-tracking-decisions.md | policies/min-session-duration · policies/user-data-isolation · policies/study-stats-rules · decisions/kst-date-aggregation · (갱신)entities/study-log,interfaces/study-session-action,queries/study-stats,queries/study-daily-map,queries/study-weekly,capabilities/study-tracking |
 | 2026-06-30 | raw/requirements/auth-requirements.md | capabilities/auth |
 | 2026-06-30 | raw/screen-definitions/auth-screens.md | entities/user · interfaces/auth-nextauth · (갱신)capabilities/auth |
+| 2026-06-30 | raw/meetings-contracts/auth-decisions.md | decisions/credentials-provider · policies/protected-routes · decisions/author-from-session · (대체)decisions/author-anonymous-until-auth→deprecated · (갱신)entities/post,entities/study-log,interfaces/post-create-action,policies/user-data-isolation,capabilities/auth |
 
 ## capabilities
 - [[capabilities/devlog]] — DevLog 글 관리(작성·조회) SPINE 허브 (R1~R5)
@@ -50,14 +51,17 @@
 - [[policies/min-session-duration]] — 최소 학습 세션 60초 미만 저장 거부 (D1)
 - [[policies/user-data-isolation]] — 학습 데이터 본인 격리·비로그인 리다이렉트 (D4)
 - [[policies/study-stats-rules]] — 통계 카드 3종 계산 기준 (누적·이번주 월요일·streak) (D3)
+- [[policies/protected-routes]] — 보호 라우트 미들웨어+페이지 이중 방어 (/write·/dashboard) (D2)
 
 ## decisions
 - [[decisions/slug-as-identifier]] — 글 식별자를 숫자 id 대신 slug로 (D1)
-- [[decisions/author-anonymous-until-auth]] — author 임시 "익명" (D4, 인증 도입 시 대체 예정)
+- [[decisions/author-anonymous-until-auth]] — author 임시 "익명" (D4) · **deprecated** → [[decisions/author-from-session]]로 대체
 - [[decisions/tag-single-denormalized]] — 태그 단일·비정규화 문자열 컬럼 (D5)
 - [[decisions/read-server-component-write-server-action]] — 읽기=SC / 쓰기=Server Action (D6)
 - [[decisions/date-string-storage]] — date를 YYYY-MM-DD 문자열로 저장 (D7)
 - [[decisions/kst-date-aggregation]] — 일자별 집계를 KST 로컬 기준으로 (UTC 아님) (D2)
+- [[decisions/credentials-provider]] — 인증 provider를 Credentials로 (SAML은 실운영 목표) (D1)
+- [[decisions/author-from-session]] — 작성자·소유자를 세션 사용자로 (author-anonymous 대체) (D3)
 
 ## infrastructure
 

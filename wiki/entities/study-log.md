@@ -9,10 +9,13 @@ sources:
     ref: "SCR-STUDY-TIMER 저장 입력, 화면→데이터 요약"
   - path: raw/meetings-contracts/study-tracking-decisions.md
     ref: "D1 최소 학습 시간, D4 본인 귀속"
+  - path: raw/meetings-contracts/auth-decisions.md
+    ref: "D3 — userId를 세션 사용자로 귀속"
 code:
   - NextJSDevlog:lib/db/schema.ts
 related:
   - "[[capabilities/study-tracking]]"
+  - "[[entities/user]]"
 tags: [devlog, study-log]
 last_verified: 2026-06-30
 ---
@@ -25,7 +28,7 @@ DevLog에서 학습자가 타이머로 측정한 학습 세션 1건. 로그인�
 
 | 속성 | 타입 | 필수 | 설명 |
 |------|------|------|------|
-| userId | string | ✅ | 기록 소유자(로그인 사용자). 본인 귀속 식별자. |
+| userId | string | ✅ | 기록 소유자(로그인 사용자). 현재 세션 사용자([[entities/user]])의 id로 귀속. 본인 귀속 식별자. |
 | startedAt | timestamp | ✅ | 학습 시작 시각. 타이머 시작 시점. |
 | durationSeconds | integer | ✅ | 학습 지속 시간(초). 타이머 경과 시간. |
 | createdAt | timestamp | ✅ | 기록 생성 시각. 저장 시 시스템이 채운다(파생 필드). |

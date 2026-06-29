@@ -2,8 +2,10 @@
 id: author-anonymous-until-auth
 type: decision
 title: 작성자(author)를 인증 도입 전까지 "익명"으로 고정
-status: confirmed
+status: deprecated
 layer: application
+superseded_by:
+  - "[[decisions/author-from-session]]"
 sources:
   - path: raw/meetings-contracts/devlog-post-decisions.md
     ref: "D4"
@@ -29,3 +31,5 @@ tags: [adr, devlog, auth, author]
 - 긍정: 인증 의존 없이 글 작성 슬라이스를 독립적으로 완성·학습할 수 있다.
 - 부정: 실제 사용자 귀속이 없어 다중 사용자 시나리오는 불가.
 - **인증 도입 시 이 결정은 후속 ADR로 대체(supersede) 예정이다.**
+
+→ [[decisions/author-from-session]]로 대체됨(인증 도입)

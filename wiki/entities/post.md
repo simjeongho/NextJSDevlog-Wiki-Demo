@@ -9,6 +9,8 @@ sources:
     ref: "화면→데이터 요약, SCR-POST-LIST, SCR-POST-WRITE, SCR-POST-DETAIL"
   - path: raw/meetings-contracts/devlog-post-decisions.md
     ref: "D1~D7 — 파생 필드 규칙 및 아키텍처 결정"
+  - path: raw/meetings-contracts/auth-decisions.md
+    ref: "D3 — author를 세션 사용자로 귀속"
 code:
   - NextJSDevlog:lib/db/schema.ts
 related:
@@ -20,6 +22,8 @@ related:
   - "[[decisions/tag-single-denormalized]]"
   - "[[decisions/date-string-storage]]"
   - "[[decisions/author-anonymous-until-auth]]"
+  - "[[entities/user]]"
+  - "[[decisions/author-from-session]]"
 tags: [devlog, post]
 last_verified: 2026-06-29
 ---
@@ -34,7 +38,7 @@ DevLog에서 학습자가 작성·발행하는 글 1건. 목록·상세·작성 
 |------|------|------|------|
 | slug | string | ✅ | URL 식별자. 고유. 저장 시 시스템이 채운다(파생 필드). 규칙: [[policies/slug-derivation]]. |
 | title | string | ✅ | 글 제목. 사용자가 직접 입력. |
-| author | string | ✅ | 작성자. 현재 "익명" 고정(결정: [[decisions/author-anonymous-until-auth]]). |
+| author | string | ✅ | 작성자. 현재 세션 사용자(name)로 귀속 — [[decisions/author-from-session]]. |
 | date | string(YYYY-MM-DD) | ✅ | 작성일. 저장 시 시스템이 채운다(파생 필드). 결정: [[decisions/date-string-storage]]. |
 | tag | string | ✅ | 분류 태그. 단일 선택(React / Next.js / TypeScript / CSS / DB / 기타). 결정: [[decisions/tag-single-denormalized]]. |
 | excerpt | string | ✅ | 본문 요약. 저장 시 시스템이 자동 생성(파생 필드). 규칙: [[policies/excerpt-auto-generation]]. |
@@ -49,7 +53,7 @@ DevLog에서 학습자가 작성·발행하는 글 1건. 목록·상세·작성 
 - slug 생성 알고리즘: [[policies/slug-derivation]]
 - readingTime 계산식(ceil(글자수/500)): [[policies/reading-time-calculation]]
 - excerpt 추출(본문 앞 100자): [[policies/excerpt-auto-generation]]
-- author 임시 처리("익명" 고정): [[decisions/author-anonymous-until-auth]]
+- author 귀속(현재 세션 사용자): [[decisions/author-from-session]]
 
 ## 불변 규칙
 

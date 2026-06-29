@@ -10,6 +10,8 @@ sources:
     ref: "§2 R1~R4, §3"
   - path: raw/screen-definitions/auth-screens.md
     ref: "SCR-LOGIN, SCR-HEADER-AUTH, 보호 라우트, 화면→데이터 요약"
+  - path: raw/meetings-contracts/auth-decisions.md
+    ref: "D1 Credentials provider, D2 보호 라우트 이중 방어, D3 작성자 귀속"
 traces: []
 tags: [devlog, auth]
 last_verified: 2026-06-30
@@ -33,7 +35,9 @@ DevLog의 **인증·세션·보호 라우트** 업무 능력을 묶는 SPINE 허
 
 - **엔티티**: [[entities/user]] — 세션 사용자(id·name)
 - **인터페이스**: [[interfaces/auth-nextauth]] — NextAuth 인증 경계(로그인/로그아웃·세션 발급)
-- **정책/결정**: 보호 라우트 규칙 · Credentials provider 채택(SAML은 실운영 목표) · 작성자=세션 사용자(기존 익명 결정 대체) — 회의 결정 ingest 예정.
+- **정책**: [[policies/protected-routes]] — 보호 라우트 미들웨어 + 페이지 이중 방어 규칙
+- **결정**: [[decisions/credentials-provider]] — Credentials provider 채택(SAML은 실운영 목표)
+- **결정**: [[decisions/author-from-session]] — 작성자=세션 사용자(익명 결정 대체)
 
 ## 비기능 제약
 

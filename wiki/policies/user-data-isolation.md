@@ -7,12 +7,17 @@ layer: governance
 sources:
   - path: raw/meetings-contracts/study-tracking-decisions.md
     ref: "D4. 학습 데이터는 로그인한 본인 것만 다룬다"
+  - path: raw/meetings-contracts/auth-decisions.md
+    ref: "D2 보호 라우트 이중 방어, D3 세션 사용자 귀속"
 code:
   - NextJSDevlog:lib/actions.ts
 related:
   - "[[capabilities/study-tracking]]"
   - "[[entities/study-log]]"
   - "[[interfaces/study-session-action]]"
+  - "[[entities/user]]"
+  - "[[capabilities/auth]]"
+  - "[[policies/protected-routes]]"
 tags: [devlog, study-log, security, auth]
 last_verified: 2026-06-30
 ---
@@ -23,7 +28,7 @@ last_verified: 2026-06-30
 
 ## 근거 (why)
 
-학습 기록은 개인 데이터다. 타인의 기록이 섞이면 통계·잔디밭 모두 의미를 잃고 개인 정보 침해가 발생한다. 이중 방어로 미인증 접근 경로를 차단한다.
+학습 기록은 개인 데이터다. 타인의 기록이 섞이면 통계·잔디밭 모두 의미를 잃고 개인 정보 침해가 발생한다. 이중 방어로 미인증 접근 경로를 차단한다. 세션 출처([[entities/user]])와 보호 라우트 정책([[policies/protected-routes]])이 함께 이 규칙을 뒷받침한다.
 
 ## 출처
 
