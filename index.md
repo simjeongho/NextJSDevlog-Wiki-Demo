@@ -7,8 +7,10 @@
 ## raw → wiki ingest 기록
 | 날짜 | raw 출처 | 생성/갱신 concept |
 |---|---|---|
+| 2026-06-29 | raw/requirements/devlog-product-requirements.md | capabilities/devlog |
 
 ## capabilities
+- [[capabilities/devlog]] — DevLog 글 관리(작성·조회) SPINE 허브 (R1~R5)
 
 ## processes
 
