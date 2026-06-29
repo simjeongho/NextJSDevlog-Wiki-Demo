@@ -1,0 +1,13 @@
+# 빌드 컨텍스트 PDF — 대용량·비공개. raw로 분절한 발췌만 커밋한다(plan §5.2).
+Next.js*.pdf
+Next.js 토이 프로젝트 교육 자료 기획 - Claude
+
+# 데모 핸드오프 plan — 커밋하지 않는다(plan 머리말).
+2026-06-29-nextjsdevlog-wiki-demo.md
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+
+# Node (tools/ 의존성)
+node_modules/
