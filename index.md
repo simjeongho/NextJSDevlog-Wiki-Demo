@@ -9,6 +9,7 @@
 |---|---|---|
 | 2026-06-29 | raw/requirements/devlog-product-requirements.md | capabilities/devlog |
 | 2026-06-29 | raw/screen-definitions/devlog-post-screens.md | entities/post · queries/post-list · queries/post-get-by-slug · queries/post-tags · queries/post-create · interfaces/post-create-action · (갱신)capabilities/devlog |
+| 2026-06-29 | raw/meetings-contracts/devlog-post-decisions.md | decisions/slug-as-identifier · decisions/author-anonymous-until-auth · decisions/tag-single-denormalized · decisions/read-server-component-write-server-action · decisions/date-string-storage · policies/slug-derivation · policies/reading-time-calculation · policies/excerpt-auto-generation · (갱신)entities/post,queries/post-create,interfaces/post-create-action,capabilities/devlog |
 
 ## capabilities
 - [[capabilities/devlog]] — DevLog 글 관리(작성·조회) SPINE 허브 (R1~R5)
@@ -28,8 +29,16 @@
 - [[interfaces/post-create-action]] — 글 작성 Server Action (폼 제출 경계)
 
 ## policies
+- [[policies/slug-derivation]] — slug 파생·유니크 규칙 (제목→slug, UNIQUE)
+- [[policies/reading-time-calculation]] — 읽기 시간 계산 (ceil(글자수/500))
+- [[policies/excerpt-auto-generation]] — 요약 자동 생성 (본문 앞 100자)
 
 ## decisions
+- [[decisions/slug-as-identifier]] — 글 식별자를 숫자 id 대신 slug로 (D1)
+- [[decisions/author-anonymous-until-auth]] — author 임시 "익명" (D4, 인증 도입 시 대체 예정)
+- [[decisions/tag-single-denormalized]] — 태그 단일·비정규화 문자열 컬럼 (D5)
+- [[decisions/read-server-component-write-server-action]] — 읽기=SC / 쓰기=Server Action (D6)
+- [[decisions/date-string-storage]] — date를 YYYY-MM-DD 문자열로 저장 (D7)
 
 ## infrastructure
 

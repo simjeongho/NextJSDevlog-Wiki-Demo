@@ -10,6 +10,8 @@ sources:
     ref: "§2 R1~R5, §3"
   - path: raw/screen-definitions/devlog-post-screens.md
     ref: "SCR-POST-LIST, SCR-POST-WRITE, SCR-POST-DETAIL"
+  - path: raw/meetings-contracts/devlog-post-decisions.md
+    ref: "D1~D7 — 글 슬라이스 시스템 결정"
 traces: []
 tags: [devlog, post]
 last_verified: 2026-06-29
@@ -38,12 +40,20 @@ DevLog(개발자 학습기록+블로그)의 **글(post) 작성·조회** 업무 
 - 쿼리(태그): [[queries/post-tags]]
 - 쿼리(생성): [[queries/post-create]]
 - 인터페이스: [[interfaces/post-create-action]]
+- 정책(slug): [[policies/slug-derivation]]
+- 정책(readingTime): [[policies/reading-time-calculation]]
+- 정책(excerpt): [[policies/excerpt-auto-generation]]
+- 결정(slug식별자): [[decisions/slug-as-identifier]]
+- 결정(author익명): [[decisions/author-anonymous-until-auth]]
+- 결정(태그비정규화): [[decisions/tag-single-denormalized]]
+- 결정(읽기/쓰기패턴): [[decisions/read-server-component-write-server-action]]
+- 결정(date문자열): [[decisions/date-string-storage]]
 
 ## 비기능 제약
 
 - 스택: Next.js App Router(Standalone) + TypeScript + Drizzle ORM(PostgreSQL).
-- 읽기는 Server Component 직접 조회, 쓰기는 Server Action(사내 표준 패턴).
-- 글 상세 라우팅은 숫자 id가 아닌 slug 기반.
+- 읽기는 Server Component 직접 조회, 쓰기는 Server Action(사내 표준 패턴). 결정: [[decisions/read-server-component-write-server-action]].
+- 글 상세 라우팅은 숫자 id가 아닌 slug 기반. 결정: [[decisions/slug-as-identifier]].
 
 ## 인수 기준 (TDD 시드)
 

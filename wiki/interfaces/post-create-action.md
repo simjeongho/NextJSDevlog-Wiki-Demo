@@ -7,18 +7,21 @@ layer: application
 sources:
   - path: raw/screen-definitions/devlog-post-screens.md
     ref: "SCR-POST-WRITE — 발행 동작: 제목·태그·본문 수신→저장→상세로 리다이렉트"
+  - path: raw/meetings-contracts/devlog-post-decisions.md
+    ref: "D6 — 읽기=Server Component, 쓰기=Server Action 표준"
 code:
   - NextJSDevlog:lib/actions.ts
 related:
   - "[[capabilities/devlog]]"
   - "[[queries/post-create]]"
+  - "[[decisions/read-server-component-write-server-action]]"
 tags: [devlog, post, server-action, write]
 last_verified: 2026-06-29
 ---
 
 ## 프로토콜
 
-Next.js Server Action (폼 제출 경계). 클라이언트 폼에서 직접 호출된다.
+Next.js Server Action (폼 제출 경계). 클라이언트 폼에서 직접 호출된다. 쓰기=Server Action 패턴 결정: [[decisions/read-server-component-write-server-action]].
 
 ## 요청·응답 스키마
 
