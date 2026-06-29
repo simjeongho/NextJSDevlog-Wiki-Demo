@@ -10,9 +10,11 @@
 | 2026-06-29 | raw/requirements/devlog-product-requirements.md | capabilities/devlog |
 | 2026-06-29 | raw/screen-definitions/devlog-post-screens.md | entities/post · queries/post-list · queries/post-get-by-slug · queries/post-tags · queries/post-create · interfaces/post-create-action · (갱신)capabilities/devlog |
 | 2026-06-29 | raw/meetings-contracts/devlog-post-decisions.md | decisions/slug-as-identifier · decisions/author-anonymous-until-auth · decisions/tag-single-denormalized · decisions/read-server-component-write-server-action · decisions/date-string-storage · policies/slug-derivation · policies/reading-time-calculation · policies/excerpt-auto-generation · (갱신)entities/post,queries/post-create,interfaces/post-create-action,capabilities/devlog |
+| 2026-06-30 | raw/requirements/study-tracking-requirements.md | capabilities/study-tracking |
 
 ## capabilities
 - [[capabilities/devlog]] — DevLog 글 관리(작성·조회) SPINE 허브 (R1~R5)
+- [[capabilities/study-tracking]] — 학습 기록·시각화(타이머·잔디밭·차트) SPINE 허브 (R1~R5)
 
 ## processes
 
