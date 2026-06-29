@@ -12,6 +12,7 @@
 | 2026-06-29 | raw/meetings-contracts/devlog-post-decisions.md | decisions/slug-as-identifier · decisions/author-anonymous-until-auth · decisions/tag-single-denormalized · decisions/read-server-component-write-server-action · decisions/date-string-storage · policies/slug-derivation · policies/reading-time-calculation · policies/excerpt-auto-generation · (갱신)entities/post,queries/post-create,interfaces/post-create-action,capabilities/devlog |
 | 2026-06-30 | raw/requirements/study-tracking-requirements.md | capabilities/study-tracking |
 | 2026-06-30 | raw/screen-definitions/study-tracking-screens.md | entities/study-log · queries/study-session-create · queries/study-daily-map · queries/study-weekly · queries/study-stats · interfaces/study-session-action · (갱신)capabilities/study-tracking |
+| 2026-06-30 | raw/meetings-contracts/study-tracking-decisions.md | policies/min-session-duration · policies/user-data-isolation · policies/study-stats-rules · decisions/kst-date-aggregation · (갱신)entities/study-log,interfaces/study-session-action,queries/study-stats,queries/study-daily-map,queries/study-weekly,capabilities/study-tracking |
 
 ## capabilities
 - [[capabilities/devlog]] — DevLog 글 관리(작성·조회) SPINE 허브 (R1~R5)
@@ -41,6 +42,9 @@
 - [[policies/slug-derivation]] — slug 파생·유니크 규칙 (제목→slug, UNIQUE)
 - [[policies/reading-time-calculation]] — 읽기 시간 계산 (ceil(글자수/500))
 - [[policies/excerpt-auto-generation]] — 요약 자동 생성 (본문 앞 100자)
+- [[policies/min-session-duration]] — 최소 학습 세션 60초 미만 저장 거부 (D1)
+- [[policies/user-data-isolation]] — 학습 데이터 본인 격리·비로그인 리다이렉트 (D4)
+- [[policies/study-stats-rules]] — 통계 카드 3종 계산 기준 (누적·이번주 월요일·streak) (D3)
 
 ## decisions
 - [[decisions/slug-as-identifier]] — 글 식별자를 숫자 id 대신 slug로 (D1)
@@ -48,6 +52,7 @@
 - [[decisions/tag-single-denormalized]] — 태그 단일·비정규화 문자열 컬럼 (D5)
 - [[decisions/read-server-component-write-server-action]] — 읽기=SC / 쓰기=Server Action (D6)
 - [[decisions/date-string-storage]] — date를 YYYY-MM-DD 문자열로 저장 (D7)
+- [[decisions/kst-date-aggregation]] — 일자별 집계를 KST 로컬 기준으로 (UTC 아님) (D2)
 
 ## infrastructure
 

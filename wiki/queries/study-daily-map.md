@@ -7,11 +7,14 @@ layer: data
 sources:
   - path: raw/screen-definitions/study-tracking-screens.md
     ref: "SCR-STUDY-DASHBOARD 잔디밭(Activity Graph), 화면→데이터 요약 — 일자별 학습량 집계"
+  - path: raw/meetings-contracts/study-tracking-decisions.md
+    ref: "D2 KST 집계"
 code:
   - NextJSDevlog:lib/study-logs.ts
 related:
   - "[[entities/study-log]]"
   - "[[capabilities/study-tracking]]"
+  - "[[decisions/kst-date-aggregation]]"
 tags: [devlog, study-log]
 last_verified: 2026-06-30
 ---
@@ -29,10 +32,13 @@ last_verified: 2026-06-30
 - 입력: `userId`(현재 로그인 사용자), 기준 날짜(26주 범위)
 - 출력: `{ date: string(YYYY-MM-DD), totalSeconds: number }[]` — 일자 키별 지속 시간 합
 
+## 박힌 업무 규칙
+
+- 날짜 집계 기준: [[decisions/kst-date-aggregation]] (KST 로컬 시각 기준 — UTC 아님)
+
 ## 왜 이렇게 짰는가
 
 - 잔디밭은 26주(GitHub contribution graph 스타일) 학습량 다크 미니멀 시각화가 기획 요건이다.
-- 날짜 집계 기준(UTC vs KST)은 회의 결정 예정.
 
 ## 코드 위치
 

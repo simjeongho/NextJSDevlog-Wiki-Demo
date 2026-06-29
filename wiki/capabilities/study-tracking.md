@@ -10,6 +10,8 @@ sources:
     ref: "§2 R1~R5, §3"
   - path: raw/screen-definitions/study-tracking-screens.md
     ref: "SCR-STUDY-TIMER, SCR-STUDY-DASHBOARD, 화면→데이터 요약"
+  - path: raw/meetings-contracts/study-tracking-decisions.md
+    ref: "D1~D4 시스템 결정사항"
 traces: []
 tags: [devlog, study-log]
 last_verified: 2026-06-30
@@ -38,7 +40,10 @@ DevLog의 **학습 시간 측정 → 저장 → 시각화** 업무 능력을 묶
 - **쿼리 — 주간 차트**: [[queries/study-weekly]] — 최근 7일 일자별 학습 시간(분) 집계.
 - **쿼리 — 통계**: [[queries/study-stats]] — 누적·이번 주·연속일수 집계.
 - **인터페이스**: [[interfaces/study-session-action]] — 타이머→저장 Server Action 경계.
-- **정책/결정**: 최소 학습 시간 · 로컬(KST) 날짜 집계 · streak 정의 등 — 회의 결정 ingest 예정.
+- **정책 — 최소 세션**: [[policies/min-session-duration]] — 60초 미만 세션 저장 거부.
+- **정책 — 데이터 격리**: [[policies/user-data-isolation]] — userId 한정·비로그인 리다이렉트.
+- **정책 — 통계 기준**: [[policies/study-stats-rules]] — 누적합·이번 주 월요일·streak 정의.
+- **결정 — KST 집계**: [[decisions/kst-date-aggregation]] — 일자 집계를 KST 로컬 기준으로.
 
 ## 비기능 제약
 
@@ -49,6 +54,7 @@ DevLog의 **학습 시간 측정 → 저장 → 시각화** 업무 능력을 묶
 ## 인수 기준 (TDD 시드)
 
 - [ ] 타이머로 측정한 학습 세션이 본인 기록으로 DB에 저장된다.
+- [ ] 60초 미만 세션은 저장되지 않는다.
 - [ ] 대시보드에 누적·이번 주·연속일수 통계 카드가 표시된다.
 - [ ] 26주 잔디밭과 최근 7일 주간 차트가 표시된다.
 - [ ] 비로그인 사용자는 대시보드에 접근할 수 없다.

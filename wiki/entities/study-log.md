@@ -7,6 +7,8 @@ layer: data
 sources:
   - path: raw/screen-definitions/study-tracking-screens.md
     ref: "SCR-STUDY-TIMER 저장 입력, 화면→데이터 요약"
+  - path: raw/meetings-contracts/study-tracking-decisions.md
+    ref: "D1 최소 학습 시간, D4 본인 귀속"
 code:
   - NextJSDevlog:lib/db/schema.ts
 related:
@@ -30,8 +32,8 @@ DevLog에서 학습자가 타이머로 측정한 학습 세션 1건. 로그인�
 
 ## 불변 규칙
 
-- 로그인한 본인의 기록으로만 귀속된다(`userId` = 현재 세션 사용자).
-- 최소 학습 시간 미만인 세션은 저장되지 않는다(구체 값은 회의 결정 예정).
+- 로그인한 본인의 기록으로만 귀속된다(`userId` = 현재 세션 사용자). → [[policies/user-data-isolation]]
+- 최소 학습 시간(60초) 미만인 세션은 저장되지 않는다. → [[policies/min-session-duration]]
 
 ## 관계
 

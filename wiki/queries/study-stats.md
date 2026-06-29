@@ -7,11 +7,15 @@ layer: data
 sources:
   - path: raw/screen-definitions/study-tracking-screens.md
     ref: "SCR-STUDY-DASHBOARD 통계 카드 3개, 화면→데이터 요약 — 통계 집계"
+  - path: raw/meetings-contracts/study-tracking-decisions.md
+    ref: "D2 KST 집계, D3 통계 기준"
 code:
   - NextJSDevlog:lib/study-logs.ts
 related:
   - "[[entities/study-log]]"
   - "[[capabilities/study-tracking]]"
+  - "[[policies/study-stats-rules]]"
+  - "[[decisions/kst-date-aggregation]]"
 tags: [devlog, study-log]
 last_verified: 2026-06-30
 ---
@@ -29,12 +33,13 @@ last_verified: 2026-06-30
 - 입력: `userId`(현재 로그인 사용자), 기준 날짜(이번 주 범위·streak 계산 기준)
 - 출력:
   - `totalSeconds`: 가입 이후 누적 학습 시간(초)
-  - `weekSeconds`: 이번 주 학습 시간(초, 주 시작 기준)
-  - `streakDays`: 오늘부터 거꾸로 연속으로 학습한 일수
+  - `weekSeconds`: 이번 주 학습 시간(초, 월요일 00:00 기준)
+  - `streakDays`: 오늘부터 거꾸로 연속으로 학습한 일수 (학습량 0인 날에서 종료)
 
 ## 박힌 업무 규칙
 
-- streak 정의(연속 학습 일수 계산 기준)와 주 시작 기준(월요일 vs 일요일)은 회의 결정 예정.
+- 계산 기준 전반: [[policies/study-stats-rules]] (누적합·월요일 기준 주간·streak 정의)
+- 날짜 집계 기준: [[decisions/kst-date-aggregation]] (KST 로컬 시각 기준)
 
 ## 왜 이렇게 짰는가
 
