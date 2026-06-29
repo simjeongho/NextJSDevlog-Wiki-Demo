@@ -1,0 +1,39 @@
+---
+id: study-daily-map
+type: query
+title: 일자별 학습량 집계 (잔디밭용, 26주)
+status: draft
+layer: data
+sources:
+  - path: raw/screen-definitions/study-tracking-screens.md
+    ref: "SCR-STUDY-DASHBOARD 잔디밭(Activity Graph), 화면→데이터 요약 — 일자별 학습량 집계"
+code:
+  - NextJSDevlog:lib/study-logs.ts
+related:
+  - "[[entities/study-log]]"
+  - "[[capabilities/study-tracking]]"
+tags: [devlog, study-log]
+last_verified: 2026-06-30
+---
+
+## 하는 일 (평문)
+
+지난 26주(약 182일)의 일자별 학습 시간 합계를 반환한다. 잔디밭(Activity Graph) 셀 렌더링에 사용된다. 반환 형태는 일자 키(YYYY-MM-DD)별 `durationSeconds` 합산 맵이다.
+
+## 건드리는 테이블·엔티티
+
+- [[entities/study-log]]
+
+## 입출력
+
+- 입력: `userId`(현재 로그인 사용자), 기준 날짜(26주 범위)
+- 출력: `{ date: string(YYYY-MM-DD), totalSeconds: number }[]` — 일자 키별 지속 시간 합
+
+## 왜 이렇게 짰는가
+
+- 잔디밭은 26주(GitHub contribution graph 스타일) 학습량 다크 미니멀 시각화가 기획 요건이다.
+- 날짜 집계 기준(UTC vs KST)은 회의 결정 예정.
+
+## 코드 위치
+
+- `NextJSDevlog:lib/study-logs.ts`

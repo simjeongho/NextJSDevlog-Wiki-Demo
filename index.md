@@ -11,6 +11,7 @@
 | 2026-06-29 | raw/screen-definitions/devlog-post-screens.md | entities/post · queries/post-list · queries/post-get-by-slug · queries/post-tags · queries/post-create · interfaces/post-create-action · (갱신)capabilities/devlog |
 | 2026-06-29 | raw/meetings-contracts/devlog-post-decisions.md | decisions/slug-as-identifier · decisions/author-anonymous-until-auth · decisions/tag-single-denormalized · decisions/read-server-component-write-server-action · decisions/date-string-storage · policies/slug-derivation · policies/reading-time-calculation · policies/excerpt-auto-generation · (갱신)entities/post,queries/post-create,interfaces/post-create-action,capabilities/devlog |
 | 2026-06-30 | raw/requirements/study-tracking-requirements.md | capabilities/study-tracking |
+| 2026-06-30 | raw/screen-definitions/study-tracking-screens.md | entities/study-log · queries/study-session-create · queries/study-daily-map · queries/study-weekly · queries/study-stats · interfaces/study-session-action · (갱신)capabilities/study-tracking |
 
 ## capabilities
 - [[capabilities/devlog]] — DevLog 글 관리(작성·조회) SPINE 허브 (R1~R5)
@@ -20,15 +21,21 @@
 
 ## entities
 - [[entities/post]] — 글 1건의 데이터 모양 (slug·title·author·date·tag·excerpt·content·readingTime·coverImage)
+- [[entities/study-log]] — 학습 기록 1건 (userId·startedAt·durationSeconds·createdAt)
 
 ## queries
 - [[queries/post-list]] — 글 목록 조회 (작성일 최신순)
 - [[queries/post-get-by-slug]] — slug 단건 조회 (없으면 404)
 - [[queries/post-tags]] — 태그 목록 조회 (중복 제거)
 - [[queries/post-create]] — 글 생성 INSERT (필수 3필드 + 파생 필드 자동)
+- [[queries/study-session-create]] — 학습 세션 저장 INSERT (타이머 정지 시)
+- [[queries/study-daily-map]] — 일자별 학습량 집계 (잔디밭, 26주)
+- [[queries/study-weekly]] — 최근 7일 학습 시간 집계 (주간 차트, 분)
+- [[queries/study-stats]] — 학습 통계 집계 (누적·이번 주·연속일수)
 
 ## interfaces
 - [[interfaces/post-create-action]] — 글 작성 Server Action (폼 제출 경계)
+- [[interfaces/study-session-action]] — 학습 세션 저장 Server Action (타이머→저장)
 
 ## policies
 - [[policies/slug-derivation]] — slug 파생·유니크 규칙 (제목→slug, UNIQUE)

@@ -1,0 +1,44 @@
+---
+id: study-session-action
+type: interface
+title: 학습 세션 저장 Server Action
+status: draft
+layer: application
+sources:
+  - path: raw/screen-definitions/study-tracking-screens.md
+    ref: "SCR-STUDY-TIMER 동작 — 정지 시 세션 저장, 화면→데이터 요약 — 학습 세션 저장"
+code:
+  - NextJSDevlog:lib/actions.ts
+related:
+  - "[[capabilities/study-tracking]]"
+  - "[[queries/study-session-create]]"
+  - "[[entities/study-log]]"
+tags: [devlog, study-log, server-action]
+last_verified: 2026-06-30
+---
+
+## 프로토콜
+
+Next.js Server Action (POST). 타이머(클라이언트 컴포넌트)가 정지 시 호출한다.
+
+## 요청·응답 스키마
+
+- 요청: `{ startedAt: timestamp, durationSeconds: integer }`
+- 응답: 저장 성공 | 오류(최소 시간 미만·미인증 등)
+
+## 시퀀스
+
+1. 타이머 정지 → 클라이언트가 `startedAt`, `durationSeconds` 전송.
+2. Server Action 수신 → 입력 검증(최소 학습 시간 기준은 회의 결정 예정).
+3. 현재 세션의 `userId`로 본인 귀속 확인.
+4. [[queries/study-session-create]] 호출 → DB INSERT.
+5. 결과 반환.
+
+## 에러 처리
+
+- 미인증(비로그인) 요청: 오류 반환.
+- 최소 학습 시간 미만: 저장 거부(구체 기준 회의 결정 예정).
+
+## 외부 시스템 / 소유자
+
+- 시스템: NextJSDevlog App Router / 소유자: 미정

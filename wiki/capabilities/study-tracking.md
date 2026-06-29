@@ -8,6 +8,8 @@ layer: application
 sources:
   - path: raw/requirements/study-tracking-requirements.md
     ref: "§2 R1~R5, §3"
+  - path: raw/screen-definitions/study-tracking-screens.md
+    ref: "SCR-STUDY-TIMER, SCR-STUDY-DASHBOARD, 화면→데이터 요약"
 traces: []
 tags: [devlog, study-log]
 last_verified: 2026-06-30
@@ -30,11 +32,12 @@ DevLog의 **학습 시간 측정 → 저장 → 시각화** 업무 능력을 묶
 
 ## 구성요소
 
-후속 화면정의서 ingest(`raw/screen-definitions/study-tracking-screens.md`)에서 아래가 증류되어 이 허브에 연결될 예정이다. (아직 생성 전이라 링크는 텍스트로만 표기)
-
-- **엔티티**: study-log(학습 기록 1건) — 화면정의서 ingest 예정.
-- **쿼리**: 세션 저장 · 일자별 집계(잔디밭) · 주간 집계 · 통계 집계 — 화면정의서 ingest 예정.
-- **인터페이스**: 학습 세션 저장 Server Action — 화면정의서 ingest 예정.
+- **엔티티**: [[entities/study-log]] — 학습 기록 1건(userId·startedAt·durationSeconds·createdAt).
+- **쿼리 — 저장**: [[queries/study-session-create]] — 타이머 정지 시 세션 INSERT.
+- **쿼리 — 잔디밭**: [[queries/study-daily-map]] — 26주 일자별 학습량 집계.
+- **쿼리 — 주간 차트**: [[queries/study-weekly]] — 최근 7일 일자별 학습 시간(분) 집계.
+- **쿼리 — 통계**: [[queries/study-stats]] — 누적·이번 주·연속일수 집계.
+- **인터페이스**: [[interfaces/study-session-action]] — 타이머→저장 Server Action 경계.
 - **정책/결정**: 최소 학습 시간 · 로컬(KST) 날짜 집계 · streak 정의 등 — 회의 결정 ingest 예정.
 
 ## 비기능 제약
