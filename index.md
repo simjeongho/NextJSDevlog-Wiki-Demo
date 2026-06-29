@@ -14,6 +14,7 @@
 | 2026-06-30 | raw/screen-definitions/study-tracking-screens.md | entities/study-log · queries/study-session-create · queries/study-daily-map · queries/study-weekly · queries/study-stats · interfaces/study-session-action · (갱신)capabilities/study-tracking |
 | 2026-06-30 | raw/meetings-contracts/study-tracking-decisions.md | policies/min-session-duration · policies/user-data-isolation · policies/study-stats-rules · decisions/kst-date-aggregation · (갱신)entities/study-log,interfaces/study-session-action,queries/study-stats,queries/study-daily-map,queries/study-weekly,capabilities/study-tracking |
 | 2026-06-30 | raw/requirements/auth-requirements.md | capabilities/auth |
+| 2026-06-30 | raw/screen-definitions/auth-screens.md | entities/user · interfaces/auth-nextauth · (갱신)capabilities/auth |
 
 ## capabilities
 - [[capabilities/devlog]] — DevLog 글 관리(작성·조회) SPINE 허브 (R1~R5)
@@ -25,6 +26,7 @@
 ## entities
 - [[entities/post]] — 글 1건의 데이터 모양 (slug·title·author·date·tag·excerpt·content·readingTime·coverImage)
 - [[entities/study-log]] — 학습 기록 1건 (userId·startedAt·durationSeconds·createdAt)
+- [[entities/user]] — 세션 사용자 신원 (id·name, DB 테이블 없음·세션 출처)
 
 ## queries
 - [[queries/post-list]] — 글 목록 조회 (작성일 최신순)
@@ -39,6 +41,7 @@
 ## interfaces
 - [[interfaces/post-create-action]] — 글 작성 Server Action (폼 제출 경계)
 - [[interfaces/study-session-action]] — 학습 세션 저장 Server Action (타이머→저장)
+- [[interfaces/auth-nextauth]] — NextAuth 인증 경계 (로그인/로그아웃·세션 발급)
 
 ## policies
 - [[policies/slug-derivation]] — slug 파생·유니크 규칙 (제목→slug, UNIQUE)

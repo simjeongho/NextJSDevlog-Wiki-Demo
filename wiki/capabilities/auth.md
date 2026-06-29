@@ -8,6 +8,8 @@ layer: application
 sources:
   - path: raw/requirements/auth-requirements.md
     ref: "§2 R1~R4, §3"
+  - path: raw/screen-definitions/auth-screens.md
+    ref: "SCR-LOGIN, SCR-HEADER-AUTH, 보호 라우트, 화면→데이터 요약"
 traces: []
 tags: [devlog, auth]
 last_verified: 2026-06-30
@@ -29,10 +31,8 @@ DevLog의 **인증·세션·보호 라우트** 업무 능력을 묶는 SPINE 허
 
 ## 구성요소
 
-후속 화면정의서·회의 결정 ingest에서 아래가 증류되어 연결될 예정이다. (아직 생성 전이라 텍스트로만 표기)
-
-- **엔티티**: user(세션 사용자: id·name) — 화면정의서 ingest 예정.
-- **인터페이스**: NextAuth 인증 경계(로그인/로그아웃·세션 발급) — 화면정의서 ingest 예정.
+- **엔티티**: [[entities/user]] — 세션 사용자(id·name)
+- **인터페이스**: [[interfaces/auth-nextauth]] — NextAuth 인증 경계(로그인/로그아웃·세션 발급)
 - **정책/결정**: 보호 라우트 규칙 · Credentials provider 채택(SAML은 실운영 목표) · 작성자=세션 사용자(기존 익명 결정 대체) — 회의 결정 ingest 예정.
 
 ## 비기능 제약
