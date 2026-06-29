@@ -44,10 +44,11 @@ DevLog(개발자 학습기록+블로그)의 **글(post) 작성·조회** 업무 
 - 정책(readingTime): [[policies/reading-time-calculation]]
 - 정책(excerpt): [[policies/excerpt-auto-generation]]
 - 결정(slug식별자): [[decisions/slug-as-identifier]]
-- 결정(author익명): [[decisions/author-anonymous-until-auth]]
+- 결정(작성자=세션): [[decisions/author-from-session]] — 기존 [[decisions/author-anonymous-until-auth]](deprecated)를 대체
 - 결정(태그비정규화): [[decisions/tag-single-denormalized]]
 - 결정(읽기/쓰기패턴): [[decisions/read-server-component-write-server-action]]
 - 결정(date문자열): [[decisions/date-string-storage]]
+- 결정(좋아요 클라이언트 전용): [[decisions/likes-client-only]]
 
 ## 비기능 제약
 

@@ -16,6 +16,7 @@
 | 2026-06-30 | raw/requirements/auth-requirements.md | capabilities/auth |
 | 2026-06-30 | raw/screen-definitions/auth-screens.md | entities/user · interfaces/auth-nextauth · (갱신)capabilities/auth |
 | 2026-06-30 | raw/meetings-contracts/auth-decisions.md | decisions/credentials-provider · policies/protected-routes · decisions/author-from-session · (대체)decisions/author-anonymous-until-auth→deprecated · (갱신)entities/post,entities/study-log,interfaces/post-create-action,policies/user-data-isolation,capabilities/auth |
+| 2026-06-30 | raw/meetings-contracts/post-likes-decision.md | decisions/likes-client-only · (갱신)entities/post,capabilities/devlog |
 
 ## capabilities
 - [[capabilities/devlog]] — DevLog 글 관리(작성·조회) SPINE 허브 (R1~R5)
@@ -62,6 +63,7 @@
 - [[decisions/kst-date-aggregation]] — 일자별 집계를 KST 로컬 기준으로 (UTC 아님) (D2)
 - [[decisions/credentials-provider]] — 인증 provider를 Credentials로 (SAML은 실운영 목표) (D1)
 - [[decisions/author-from-session]] — 작성자·소유자를 세션 사용자로 (author-anonymous 대체) (D3)
+- [[decisions/likes-client-only]] — 좋아요는 클라이언트 상태로만, DB 미영속 (기획↔구현 차이)
 
 ## infrastructure
 

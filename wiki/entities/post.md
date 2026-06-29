@@ -60,6 +60,7 @@ DevLog에서 학습자가 작성·발행하는 글 1건. 목록·상세·작성 
 - `slug` 는 글 전체에서 고유해야 한다. → [[policies/slug-derivation]]
 - 목록 화면에는 `coverImage` 없이도 표시 가능하다(선택 필드).
 - 상세 화면에서 `coverImage` 는 존재할 때만 렌더된다.
+- **좋아요(likes)는 이 엔티티의 필드가 아니다** — 클라이언트 상태(useState) 데모로만 두고 DB에 영속하지 않는다. → [[decisions/likes-client-only]]
 
 ## 관계
 
