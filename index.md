@@ -13,10 +13,12 @@
 | 2026-06-30 | raw/requirements/study-tracking-requirements.md | capabilities/study-tracking |
 | 2026-06-30 | raw/screen-definitions/study-tracking-screens.md | entities/study-log · queries/study-session-create · queries/study-daily-map · queries/study-weekly · queries/study-stats · interfaces/study-session-action · (갱신)capabilities/study-tracking |
 | 2026-06-30 | raw/meetings-contracts/study-tracking-decisions.md | policies/min-session-duration · policies/user-data-isolation · policies/study-stats-rules · decisions/kst-date-aggregation · (갱신)entities/study-log,interfaces/study-session-action,queries/study-stats,queries/study-daily-map,queries/study-weekly,capabilities/study-tracking |
+| 2026-06-30 | raw/requirements/auth-requirements.md | capabilities/auth |
 
 ## capabilities
 - [[capabilities/devlog]] — DevLog 글 관리(작성·조회) SPINE 허브 (R1~R5)
 - [[capabilities/study-tracking]] — 학습 기록·시각화(타이머·잔디밭·차트) SPINE 허브 (R1~R5)
+- [[capabilities/auth]] — 인증·세션·보호 라우트 SPINE 허브 (R1~R4) — 글·학습기록 슬라이스의 공통 기반
 
 ## processes
 
